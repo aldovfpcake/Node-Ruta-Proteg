@@ -1,0 +1,43 @@
+# Dependencias
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Archivos de build y distribución
+dist/
+build/
+*.log
+coverage/
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Archivos de base de datos
+*.db
+*.sqlite
+
+# Archivos temporales de Windows
+$RECYCLE.BIN/
+Thumbs.db
+
+# Certificados SSL
+*.pem
+*.key
+
+# package-lock.json (opcional, descomenta si prefieres yarn.lock)
+# package-lock.json
